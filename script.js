@@ -1,0 +1,1 @@
+const b=document.getElementById('menu');const n=document.getElementById('nav');if(b&&n){b.addEventListener('click',()=>n.classList.toggle('open'));}

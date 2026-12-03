@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rossanawe.github.io/sitemap.xml
